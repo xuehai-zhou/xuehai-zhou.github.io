@@ -74,7 +74,7 @@
       {
         scanner: 'A potted soybean passes through a CT scanner',
         slices: 'Successive CT slices of a pot showing root cross sections',
-        tracing: 'Five stages of following and selecting root paths in a 3D point cloud',
+        tracing: 'RootWeave traces the taproot and lateral branches, then shows the 3D skeleton rotating through 360 degrees',
         multimap: 'Tracking and counting strawberries by ripeness in field video',
       }[clip],
     );
