@@ -556,9 +556,6 @@ h2 {
 .rootweave img {
   object-position: 50% 30%;
 }
-.ct img {
-  object-position: 50% 84%;
-}
 .play {
   position: absolute;
   bottom: 15px;
@@ -1222,6 +1219,10 @@ video {
   }
 }
 @media (max-width: 410px) {
+  #clips button {
+    font-size: 13px;
+    padding: 10px 8px;
+  }
   .socials a:last-child {
     font-size: 0;
     gap: 0;
@@ -1245,6 +1246,13 @@ video {
   }
 }
 @media (max-width: 365px) {
+  #clips {
+    gap: 2px;
+    padding-inline: 8px;
+  }
+  #clips button {
+    padding-inline: 6px;
+  }
   .controls {
     gap: 4px;
   }

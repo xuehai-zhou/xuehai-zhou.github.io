@@ -72,6 +72,7 @@
     player.setAttribute(
       'aria-label',
       {
+        'roots-in-ct': 'The growing medium fades away to reveal a soybean root system rotating through 360 degrees',
         scanner: 'A potted soybean passes through a CT scanner',
         slices: 'Successive CT slices of a pot showing root cross sections',
         tracing: 'RootWeave traces the taproot and lateral branches, then shows the 3D skeleton rotating through 360 degrees',

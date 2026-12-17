@@ -28,4 +28,4 @@ The [RootWeave example](https://github.com/xuehai-zhou/RootWeave/tree/d2d48e6625
 
 `media/specimen.bin` stores the point and path counts as two little-endian unsigned 32-bit integers. Each point has three signed 16-bit coordinates in units of 1/288 mm. A byte per point assigns its nearest path. Each path starts with an unsigned 16-bit vertex count followed by coordinates in the same format.
 
-The four MP4 clips come from Xuehai Zhou’s root tracing, strawberry tracking and CT imaging demonstrations. The videos load only when a visitor opens a project. The typeface licenses are stored alongside the local fonts.
+The five MP4 clips come from Xuehai Zhou’s root tracing, strawberry tracking and CT imaging demonstrations. Roots in CT opens with a rotating 3D reconstruction and also offers the scanner and slice videos. The videos load only when a visitor opens a project. The typeface licenses are stored alongside the local fonts.

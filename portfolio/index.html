@@ -120,15 +120,15 @@
           </a>
         </article>
         <article class="project">
-          <a class="project-open" data-target="ct" href="media/scanner.mp4" aria-haspopup="dialog">
+          <a class="project-open" data-target="ct" href="media/roots-in-ct.mp4" aria-haspopup="dialog">
             <div class="cover ct">
-              <img alt="" width="840" height="492" src="media/ct.jpg">
+              <img alt="" width="1920" height="1080" src="media/roots-in-ct.jpg">
               <span class="play"><svg class="icon i-play" aria-hidden="true"><use href="#i-play"/></svg></span>
             </div>
             <div class="project-text">
               <p class="kicker">Volumetric imaging</p>
               <h3>Roots in CT</h3>
-              <p>Reconstructing root systems inside intact pots, one CT slice at a time.</p>
+              <p>Separating soybean roots from the growing medium in 3D CT scans.</p>
             </div>
           </a>
         </article>
@@ -336,7 +336,8 @@
     </div>
     <div class="dialog-body">
       <div id="clips" role="group" aria-label="Select a clip" hidden>
-        <button type="button" data-clip="scanner" aria-pressed="true">CT scanner</button>
+        <button type="button" data-clip="roots-in-ct" aria-pressed="true">3D model</button>
+        <button type="button" data-clip="scanner" aria-pressed="false">CT scanner</button>
         <button type="button" data-clip="slices" aria-pressed="false">Scan slices</button>
       </div>
       <video controls playsinline muted loop preload="none"></video>
@@ -368,9 +369,9 @@
       <a href="https://doi.org/10.1016/j.eswa.2024.124587"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg>Read paper</a>
     </div>
   </template>
-  <template data-project="ct" data-video="scanner" data-name="Roots in CT">
-    <p>Medical CT scanners can reveal the structure of roots without digging up the plant. A single scan produces a stack of 2D slices. In each slice, thin roots can be hard to distinguish from the surrounding growing medium.</p>
-    <p>I built Vasrizo to help researchers review the volume and repair gaps in root segmentation masks. The first clip shows how a potted plants move through the scanner. The second lets you follow the changes in cross section through a pot.</p>
+  <template data-project="ct" data-video="roots-in-ct" data-name="Roots in CT">
+    <p>A medical CT scan captures the root system of a soybean plant inside an intact pot. The growing medium fades from view, then the roots rotate 360° to reveal branches hidden from the initial angle.</p>
+    <p>Fine roots can be difficult to distinguish in individual CT slices. I built Vasrizo to help researchers inspect the volume in 3D and correct gaps in the root segmentation.</p>
     <div class="resources">
       <a href="https://github.com/xuehai-zhou/Vasrizo"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg>Vasrizo on GitHub</a>
       <a href="https://doi.org/10.13031/aim.202500816"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg>Read paper</a>

@@ -20,7 +20,7 @@ const files = [
   ...['rootweave.webp', 'soybean.webp', 'ct.jpg', 'specimen.bin', 'preview.jpg'].map(
     (name) => 'media/' + name,
   ),
-  ...['tracing', 'multimap', 'scanner', 'slices'].flatMap((name) => [
+  ...['tracing', 'multimap', 'roots-in-ct', 'scanner', 'slices'].flatMap((name) => [
     'media/' + name + '.jpg',
     'media/' + name + '.mp4',
   ]),
