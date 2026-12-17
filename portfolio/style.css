@@ -556,6 +556,9 @@ h2 {
 .rootweave img {
   object-position: 50% 30%;
 }
+.ct img {
+  object-position: 50% 84%;
+}
 .play {
   position: absolute;
   bottom: 15px;
