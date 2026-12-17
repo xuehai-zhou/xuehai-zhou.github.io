@@ -1,3 +1,11 @@
+# Xuehai Zhou’s research portfolio
+
+[Website](https://xuehai-zhou.github.io/) · [Current source and publishing instructions](portfolio/README.md)
+
+The earlier site used al-folio. Its original documentation follows.
+
+---
+
 # al-folio
 
 <div align="center">

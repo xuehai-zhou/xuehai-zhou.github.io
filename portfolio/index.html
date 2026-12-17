@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xuehai Zhou | 3D Computer Vision</title>
+  <meta name="description" content="Xuehai Zhou is a PhD candidate at McGill University working on 3D reconstruction, point cloud analysis and object tracking for plant phenotyping.">
+  <meta name="theme-color" content="#060709">
+  <link rel="canonical" href="https://xuehai-zhou.github.io/">
+  <meta property="og:title" content="Xuehai Zhou | 3D Computer Vision">
+  <meta property="og:description" content="Explore a soybean root system in 3D, see tracking in the field and browse my research at McGill University.">
+  <meta property="og:image" content="https://xuehai-zhou.github.io/media/preview.jpg">
+  <meta property="og:url" content="https://xuehai-zhou.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="root-viewer.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="home">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <defs>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2h1m8 0v6h5M9 12h6m-6 4h4"/></symbol>
+      <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1 0 10.5l4.9 4.2a7.1 7.1 0 0 1 14.2 0l4.9-4.2Z"/><circle cx="12" cy="15.5" r="6.1" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.57 22c.56.1.78-.25.78-.55v-2.12c-3.17.69-3.83-1.36-3.83-1.36-.51-1.31-1.27-1.66-1.27-1.66-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.17 1.75 1.17 1.02 1.74 2.68 1.24 3.34.95.1-.73.4-1.23.73-1.51-2.52-.29-5.17-1.26-5.17-5.62 0-1.24.45-2.25 1.17-3.05-.12-.3-.51-1.44.12-3.01 0 0 .94-.31 3.1 1.15A10.9 10.9 0 0 1 12 6.21a11 11 0 0 1 2.83.38c2.16-1.46 3.1-1.15 3.1-1.15.63 1.57.24 2.71.12 3.01.72.8 1.17 1.81 1.17 3.05 0 4.37-2.66 5.33-5.19 5.61.41.35.78 1.04.78 2.1v3.14c0 .3.2.65.78.55A11.3 11.3 0 0 0 12 .9Z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.8 2h16.4A1.8 1.8 0 0 1 22 3.8v16.4a1.8 1.8 0 0 1-1.8 1.8H3.8A1.8 1.8 0 0 1 2 20.2V3.8A1.8 1.8 0 0 1 3.8 2ZM5.2 9.6h3v9.2h-3Zm1.5-4.5a1.72 1.72 0 1 0 0 3.44 1.72 1.72 0 1 0 0-3.44Zm3.4 4.5h2.84v1.26c.4-.76 1.36-1.5 2.8-1.5 3.03 0 3.6 1.88 3.6 4.4v5.04h-3v-4.47c0-1.08-.03-2.46-1.52-2.46-1.53 0-1.76 1.17-1.76 2.38v4.55H10.1Z"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8Z" fill="currentColor" stroke-width="1.4"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke-width="3.2"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+      <symbol id="i-minimize" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+      <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 11c1-3 5-4 9-4 5 0 10 2 10 5s-4 5-9 5H9M6 14l-3-3 3-3"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22S4 15 4 9a8 8 0 1 1 16 0c0 6-8 13-8 13Z"/><circle cx="12" cy="9" r="2.4"/></symbol>
+    </defs>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap header-row">
+      <a class="brand" href="#home" aria-label="Xuehai Zhou, home"><img src="mark.svg" width="49" height="25" alt=""></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="cv" href="Xuehai-Zhou-CV.pdf" download>Download CV <svg class="icon i-download" aria-hidden="true"><use href="#i-download"/></svg></a>
+      <button type="button" class="menu round" aria-expanded="false" aria-label="Navigation menu" aria-controls="nav" hidden><svg class="icon i-menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="intro">
+      <div class="intro">
+        <p class="eyebrow"><span>PhD candidate</span><span>McGill University</span></p>
+        <h1 id="intro">Xuehai Zhou<span>.</span></h1>
+        <p class="lede">I work on <strong>3D computer vision</strong> and <strong>machine learning</strong> to reconstruct plant root systems and track objects through occlusion.</p>
+        <div class="socials">
+          <a href="mailto:xuehai.zhou@mail.mcgill.ca"><svg class="icon i-mail" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+          <a href="https://github.com/xuehai-zhou"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          <a href="https://scholar.google.com/citations?user=tyNAkb4AAAAJ"><svg class="icon i-scholar" aria-hidden="true"><use href="#i-scholar"/></svg><span>Google Scholar</span></a>
+          <a href="https://www.linkedin.com/in/xuehai-zhou/"><svg class="icon i-linkedin" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        </div>
+      </div>
+      <figure class="viewer" aria-label="3D soybean root system" id="viewer">
+        <div class="stage">
+          <img class="poster" src="media/soybean.webp" width="1320" height="1050" fetchpriority="high" alt="A soybean root system reconstructed from a CT scan">
+          <canvas id="plant" aria-label="3D soybean root system. Drag or use arrow keys to rotate. Press Home to reset." tabindex="0" hidden></canvas>
+          <div class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="specimen-label">Soybean root system</div>
+          <div class="hint" aria-hidden="true"><svg class="icon i-rotate" aria-hidden="true"><use href="#i-rotate"/></svg>Drag to rotate</div>
+        </div>
+        <figcaption class="viewer-bar">
+          <span class="fallback">Soybean root system &nbsp; / &nbsp; 3D reconstruction</span>
+          <div class="controls" hidden>
+            <button type="button" class="round motion" title="Pause rotation" aria-label="Pause rotation"><svg class="icon i-pause" aria-hidden="true"><use href="#i-pause"/></svg><svg class="icon i-play" aria-hidden="true"><use href="#i-play"/></svg></button>
+            <div class="modes" role="group" aria-label="Root visualization">
+              <button type="button" data-mode="cloud" aria-pressed="true">Point cloud</button>
+              <button type="button" data-mode="skeleton" aria-pressed="false">Skeleton</button>
+              <button type="button" data-mode="branches" aria-pressed="false">Branches</button>
+            </div>
+            <button type="button" class="round expand" title="Expand 3D view" aria-label="Expand 3D view"><svg class="icon i-expand" aria-hidden="true"><use href="#i-expand"/></svg><svg class="icon i-minimize" aria-hidden="true"><use href="#i-minimize"/></svg></button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="wrap section" id="research" aria-labelledby="research-h">
+      <div class="section-head"><h2 id="research-h">Selected research</h2></div>
+      <div class="projects">
+        <article class="project">
+          <a class="project-open" data-target="rootweave" href="media/tracing.mp4" aria-haspopup="dialog">
+            <div class="cover rootweave">
+              <img alt="" width="840" height="492" src="media/rootweave.webp">
+              <span class="play"><svg class="icon i-play" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="project-text">
+              <p class="kicker">3D reconstruction</p>
+              <h3>RootWeave</h3>
+              <p>Tracing individual roots through a tangle of overlapping branches in 3D.</p>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-open" data-target="multimap" href="media/multimap.mp4" aria-haspopup="dialog">
+            <div class="cover multimap">
+              <img alt="" width="840" height="492" src="media/multimap.jpg">
+              <span class="play"><svg class="icon i-play" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="project-text">
+              <p class="kicker">Object tracking</p>
+              <h3>MultiMap</h3>
+              <p>Counting strawberries in video as leaves and other fruit move in and out of view.</p>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-open" data-target="ct" href="media/scanner.mp4" aria-haspopup="dialog">
+            <div class="cover ct">
+              <img alt="" width="840" height="492" src="media/ct.jpg">
+              <span class="play"><svg class="icon i-play" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <div class="project-text">
+              <p class="kicker">Volumetric imaging</p>
+              <h3>Roots in CT</h3>
+              <p>Reconstructing root systems inside intact pots, one CT slice at a time.</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="publications" aria-labelledby="publications-h">
+      <div class="section-head">
+        <h2 id="publications-h">Publications</h2>
+        <div class="filters" role="group" aria-label="Filter publications" hidden>
+          <button type="button" data-filter="selected" aria-pressed="true">Selected</button>
+          <button type="button" data-filter="Journal" aria-pressed="false">Journals</button>
+          <button type="button" data-filter="Conference" aria-pressed="false">Conferences</button>
+          <button type="button" data-filter="Preprint" aria-pressed="false">Preprints</button>
+          <button type="button" data-filter="all" aria-pressed="false">All</button>
+        </div>
+      </div>
+      <p class="sr" aria-live="polite" id="results"></p>
+      <ol class="publications">
+        <li data-type="Conference" data-selected>
+          <span class="year">2026</span>
+          <div class="pub-main">
+            <h3><a href="https://neurips.cc/virtual/2026/poster/155536">A Measure-Theoretic Analysis of Reasoning in Transformers: Structural Generalization and Approximation Limits</a></h3>
+            <p>Yuyang Zhang, Yifu Zhang, <b>Xuehai Zhou</b>, and Xiaoyin Chen</p>
+            <p class="venue">NeurIPS</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://neurips.cc/virtual/2026/poster/155536" aria-label="Paper for A Measure-Theoretic Analysis of Reasoning in Transformers: Structural Generalization and Approximation Limits">Paper</a>
+          </div>
+        </li>
+        <li data-type="Journal" data-selected>
+          <span class="year">2026</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1038/s44264-026-00199-w">Agentic AI in transforming agriculture: a review</a></h3>
+            <p>Daoyuan Jin, Daniel Petti, <b>Xuehai Zhou</b>, et al.</p>
+            <p class="venue">npj Sustainable Agriculture <span>· Co-first author</span></p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1038/s44264-026-00199-w" aria-label="DOI for Agentic AI in transforming agriculture: a review">DOI</a>
+          </div>
+        </li>
+        <li data-type="Journal">
+          <span class="year">2026</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.rsase.2026.102149">Detection and characterization of apple tree crowns from UAV images via enhanced Mask R-CNN and DBSCAN clustering</a></h3>
+            <p>L. He, X. Jiang, <b>Xuehai Zhou</b>, et al.</p>
+            <p class="venue">Remote Sensing Applications: Society and Environment</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.rsase.2026.102149" aria-label="DOI for Detection and characterization of apple tree crowns from UAV images via enhanced Mask R-CNN and DBSCAN clustering">DOI</a>
+          </div>
+        </li>
+        <li data-type="Journal" data-selected>
+          <span class="year">2025</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.compag.2025.110890">3D skeletonization and phenotyping for soybean root system architecture using a bio-inspired algorithm</a></h3>
+            <p><b>Xuehai Zhou</b>, Tianzi Yang, Rui Xu, Alexander Bucksch, Pierre Dutilleul, Davoud Torkamaneh, and Shangpeng Sun</p>
+            <p class="venue">Computers and Electronics in Agriculture</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.compag.2025.110890" aria-label="DOI for 3D skeletonization and phenotyping for soybean root system architecture using a bio-inspired algorithm">DOI</a>
+            <a href="assets/pdf/biotrak.pdf" aria-label="Read PDF of 3D skeletonization and phenotyping for soybean root system architecture using a bio-inspired algorithm">PDF</a>
+          </div>
+        </li>
+        <li data-type="Conference" data-selected>
+          <span class="year">2025</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.13031/aim.202500816">A high-throughput pipeline for 3D reconstruction of soybean root system architecture using macro-CT scanning</a></h3>
+            <p><b>Xuehai Zhou</b>, Marc-Antoine Chiasson, Liwen Han, Davoud Torkamaneh, Pierre Dutilleul, and Shangpeng Sun</p>
+            <p class="venue">ASABE Annual International Meeting</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.13031/aim.202500816" aria-label="DOI for A high-throughput pipeline for 3D reconstruction of soybean root system architecture using macro-CT scanning">DOI</a>
+            <a href="assets/pdf/high_throughput.pdf" aria-label="Read PDF of A high-throughput pipeline for 3D reconstruction of soybean root system architecture using macro-CT scanning">PDF</a>
+          </div>
+        </li>
+        <li data-type="Journal">
+          <span class="year">2025</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.eswa.2024.125962">Graph-Transformer with spatial-spectral features fusion for hyperspectral image classification</a></h3>
+            <p>Z. Zheng, M. Debbagh, <b>Xuehai Zhou</b>, et al.</p>
+            <p class="venue">Expert Systems with Applications</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.eswa.2024.125962" aria-label="DOI for Graph-Transformer with spatial-spectral features fusion for hyperspectral image classification">DOI</a>
+          </div>
+        </li>
+        <li data-type="Journal" data-selected>
+          <span class="year">2024</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.eswa.2024.124587">Advancing tracking-by-detection with MultiMap: Towards occlusion-resilient online multiclass strawberry counting</a></h3>
+            <p><b>Xuehai Zhou</b>, Yuyang Zhang, Xintong Jiang, Kashif Riaz, Phil Rosenbaum, Mark Lefsrud, and Shangpeng Sun</p>
+            <p class="venue">Expert Systems with Applications</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1016/j.eswa.2024.124587" aria-label="DOI for Advancing tracking-by-detection with MultiMap: Towards occlusion-resilient online multiclass strawberry counting">DOI</a>
+            <a href="assets/pdf/multimap.pdf" aria-label="Read PDF of Advancing tracking-by-detection with MultiMap: Towards occlusion-resilient online multiclass strawberry counting">PDF</a>
+          </div>
+        </li>
+        <li data-type="Conference">
+          <span class="year">2024</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.13031/aim.202401097">3D segmentation within the root system architecture using Point Transformer</a></h3>
+            <p><b>Xuehai Zhou</b>, Leshang Bai, Rui Xu, Rui Kang, Davoud Torkamaneh, and Shangpeng Sun</p>
+            <p class="venue">ASABE Annual International Meeting</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.13031/aim.202401097" aria-label="DOI for 3D segmentation within the root system architecture using Point Transformer">DOI</a>
+            <a href="assets/pdf/primary_root.pdf" aria-label="Read PDF of 3D segmentation within the root system architecture using Point Transformer">PDF</a>
+          </div>
+        </li>
+        <li data-type="Journal">
+          <span class="year">2024</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.34133/plantphenomics.0174">Toward Real Scenery: A Lightweight Tomato Growth Inspection Algorithm for Leaf Disease Detection and Fruit Counting</a></h3>
+            <p>Rui Kang, Jiaxin Huang, <b>Xuehai Zhou</b>, Ni Ren, and Shangpeng Sun</p>
+            <p class="venue">Plant Phenomics</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.34133/plantphenomics.0174" aria-label="DOI for Toward Real Scenery: A Lightweight Tomato Growth Inspection Algorithm for Leaf Disease Detection and Fruit Counting">DOI</a>
+            <a href="assets/pdf/tomato_disease_counting.pdf" aria-label="Read PDF of Toward Real Scenery: A Lightweight Tomato Growth Inspection Algorithm for Leaf Disease Detection and Fruit Counting">PDF</a>
+          </div>
+        </li>
+        <li data-type="Journal">
+          <span class="year">2023</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1002/cpe.7697">Distributed and deep vertical federated learning with big data</a></h3>
+            <p>Ji Liu, <b>Xuehai Zhou</b>, Lei Mo, Shilei Ji, Yuan Liao, Zheng Li, Qin Gu, and Dejing Dou</p>
+            <p class="venue">Concurrency and Computation: Practice and Experience</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1002/cpe.7697" aria-label="DOI for Distributed and deep vertical federated learning with big data">DOI</a>
+            <a href="assets/pdf/dvfl.pdf" aria-label="Read PDF of Distributed and deep vertical federated learning with big data">PDF</a>
+          </div>
+        </li>
+        <li data-type="Conference">
+          <span class="year">2023</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.13031/aim.202301450">A Dynamic Object Counting Method for Strawberry Fruits using Vision Transformer Networks and Kalman Filter Tracking</a></h3>
+            <p><b>Xuehai Zhou</b>, Yuyang Zhang, Shangpeng Sun, and Phil Rosenbaum</p>
+            <p class="venue">ASABE Annual International Meeting</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.13031/aim.202301450" aria-label="DOI for A Dynamic Object Counting Method for Strawberry Fruits using Vision Transformer Networks and Kalman Filter Tracking">DOI</a>
+            <a href="assets/pdf/dynamic_counting.pdf" aria-label="Read PDF of A Dynamic Object Counting Method for Strawberry Fruits using Vision Transformer Networks and Kalman Filter Tracking">PDF</a>
+          </div>
+        </li>
+        <li data-type="Preprint">
+          <span class="year">2026</span>
+          <div class="pub-main">
+            <h3><a href="https://arxiv.org/abs/2608.04460">CLEARMIND: Closed-Form Laplacian Embeddings of Arakelov-Green Resistance for Morphological Intrinsic Neuronal Distances</a></h3>
+            <p>Y. Zhang, W. Xu, <b>Xuehai Zhou</b>, S. Cao, and Q. Zhang</p>
+            <p class="venue">arXiv</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2608.04460" aria-label="Paper for CLEARMIND: Closed-Form Laplacian Embeddings of Arakelov-Green Resistance for Morphological Intrinsic Neuronal Distances">Paper</a>
+          </div>
+        </li>
+        <li data-type="Preprint">
+          <span class="year">2026</span>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.2139/ssrn.7564968">Toward robotic pollination in greenhouse: Active eye-in-hand RGB-D vision for task-oriented pose estimation of cucumber flowers</a></h3>
+            <p>J. Xi, J. Li, R. Xu, B. Zhang, C. Zhang, S. Sun, <b>Xuehai Zhou</b>, K. Chen, and R. Kang</p>
+            <p class="venue">SSRN</p>
+          </div>
+          <div class="pub-links">
+            <a href="https://doi.org/10.2139/ssrn.7564968" aria-label="DOI for Toward robotic pollination in greenhouse: Active eye-in-hand RGB-D vision for task-oriented pose estimation of cucumber flowers">DOI</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+    <section class="wrap section" id="about" aria-labelledby="about-h">
+      <div class="bio">
+        <h2 id="about-h">About me</h2>
+        <p>I’m a PhD candidate in Bioresource Engineering at <a href="https://www.mcgill.ca/bioeng/">McGill University</a>, advised by <a href="https://shangpenglab.github.io/#/">Prof. Shangpeng Sun</a>. I use images and 3D scans to study how plants grow. My doctoral research on root system architecture is supported by an FRQNT doctoral scholarship.</p>
+        <p>I’m interested in extending this work to world models that can predict how objects move when they disappear from view.</p>
+        <div class="contact">
+          <a href="mailto:xuehai.zhou@mail.mcgill.ca"><svg class="icon i-mail" aria-hidden="true"><use href="#i-mail"/></svg>xuehai.zhou@mail.mcgill.ca</a>
+          <button class="copy round" type="button" hidden aria-label="Copy email address" title="Copy email address"><svg class="icon i-copy" aria-hidden="true"><use href="#i-copy"/></svg><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></button>
+          <span role="status" class="sr" id="copied"></span>
+        </div>
+      </div>
+      <div class="background">
+        <h3>Experience</h3>
+        <dl>
+          <div><dt>MatrixSpec Solutions</dt><dd>Computer Vision Engineering Intern</dd><dd>2026 – present</dd></div>
+          <div><dt>McGill University</dt><dd>Graduate Researcher</dd><dd>2022 – present</dd></div>
+          <div><dt>Baidu Research</dt><dd>Research Assistant, Big Data Lab</dd><dd>2021 – 2022</dd></div>
+        </dl>
+        <h3>Education</h3>
+        <dl>
+          <div><dt>McGill University</dt><dd>PhD in Bioresource Engineering</dd><dd>Expected 2027</dd></div>
+          <div><dt>McGill University</dt><dd>MSc in Bioresource Engineering</dd><dd>2024</dd></div>
+          <div><dt>University of Oregon</dt><dd>BS in Computer Science, minor in Mathematics</dd><dd>2021</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© Xuehai Zhou</span><span><svg class="icon i-pin" aria-hidden="true"><use href="#i-pin"/></svg>Montréal, Canada</span><a href="#home">Back to top</a>
+  </footer>
+  <dialog id="theater" aria-labelledby="project-title">
+    <div class="dialog-head">
+      <h2 id="project-title"></h2>
+      <button class="close round" aria-label="Close project" type="button" autofocus><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="dialog-body">
+      <div id="clips" role="group" aria-label="Select a clip" hidden>
+        <button type="button" data-clip="scanner" aria-pressed="true">CT scanner</button>
+        <button type="button" data-clip="slices" aria-pressed="false">Scan slices</button>
+      </div>
+      <video controls playsinline muted loop preload="none"></video>
+      <section class="description"></section>
+    </div>
+  </dialog>
+  <dialog id="lightbox" aria-label="Interactive 3D view">
+    <div class="dialog-head">
+      <h2>Soybean root system</h2>
+      <button class="close round" aria-label="Close 3D view" type="button"><svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="mount"></div>
+    <p class="credit"><span id="mode-description"></span> · <a href="https://github.com/xuehai-zhou/RootWeave/tree/d2d48e66253ee7a0f09ad3814a1023e7e7533af6">RootWeave sample</a></p>
+  </dialog>
+  <template data-project="rootweave" data-video="tracing" data-name="RootWeave">
+    <p>It’s difficult to tell where one root ends and another begins when they cross in a scan. I developed RootWeave to follow each branch through a 3D point cloud, turning the root system into a set of connected paths.</p>
+    <p>The animation follows the main root, locates the start of a lateral root and compares possible paths. In a study of 24 soybean root systems reconstructed from photographs, estimated lengths closely matched manual measurements (R² of 0.992 for primary roots and 0.987 for lateral roots).</p>
+    <div class="resources">
+      <a href="https://github.com/xuehai-zhou/RootWeave"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg>RootWeave on GitHub</a>
+      <a href="https://doi.org/10.1016/j.compag.2025.110890"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg>Read paper</a>
+    </div>
+  </template>
+  <template data-project="multimap" data-video="multimap" data-name="MultiMap">
+    <p>A tracker assigns an ID to each fruit it detects. A gap in the sequence of IDs can inflate a count, especially when leaves temporarily hide the fruit. I developed MultiMap to keep a separate count of confirmed tracks for each ripeness class.</p>
+    <p>In tests on 30 videos recorded at one strawberry farm, DeepSORT with MultiMap achieved a mean relative counting error of 6.7% at 22.3 frames per second. The video shows the track IDs and ripeness predictions over time.</p>
+    <div class="resources">
+      <a href="https://github.com/xuehai-zhou/MultiMap"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg>MultiMap on GitHub</a>
+      <a href="https://doi.org/10.1016/j.eswa.2024.124587"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg>Read paper</a>
+    </div>
+  </template>
+  <template data-project="ct" data-video="scanner" data-name="Roots in CT">
+    <p>Medical CT scanners can reveal the structure of roots without digging up the plant. A single scan produces a stack of 2D slices. In each slice, thin roots can be hard to distinguish from the surrounding growing medium.</p>
+    <p>I built Vasrizo to help researchers review the volume and repair gaps in root segmentation masks. The first clip shows how a potted plants move through the scanner. The second lets you follow the changes in cross section through a pot.</p>
+    <div class="resources">
+      <a href="https://github.com/xuehai-zhou/Vasrizo"><svg class="icon i-github" aria-hidden="true"><use href="#i-github"/></svg>Vasrizo on GitHub</a>
+      <a href="https://doi.org/10.13031/aim.202500816"><svg class="icon i-file" aria-hidden="true"><use href="#i-file"/></svg>Read paper</a>
+    </div>
+  </template>
+</body>
+</html>
